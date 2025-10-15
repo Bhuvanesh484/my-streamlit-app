@@ -1,0 +1,16 @@
+streamlit>=1.20.0
+pandas
+scikit-learn
+joblib
+sentence-transformers
+numpy
+matplotlib
+plotly
+nltk
+scikit-plot
+tqdm
+regex
+transformers
+torch
+scikit-learn
+
